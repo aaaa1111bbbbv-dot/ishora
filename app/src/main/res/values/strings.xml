@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Ishora Control</string>
+    <string name="accessibility_desc">Kamera ishoralari orqali tizimda zoom, orqaga qaytish va surish amallarini bajarish uchun ruxsat.</string>
+</resources>
